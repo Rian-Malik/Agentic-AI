@@ -7,7 +7,7 @@ if "expression" not in st.session_state:
 # One border around the entire calculator
 with st.container(border=True):
 
-    st.title("Riyan's Calculator")
+    st.title("Riyan's Simple Calculator")
 
     # Result display
     st.text_input(
